@@ -1,0 +1,28 @@
+{
+  "matched_votes": 1200,
+  "matched_references": 120,
+  "matched_stimuli": 120,
+  "stimulus_order_digest": "2f85284b33c89e6af109a67447b4f3756641d320306220c29d77ef759a1c37ed",
+  "guards": {
+    "BALANCED.json": {
+      "sha256": "3467000e11c40778eba559242b42bb1fae8137bd383b975d82ee6b21703bc7c3",
+      "timing_only": "accepted",
+      "altered_scientific_field": "rejected",
+      "altered_reference": "rejected"
+    },
+    "QWEN17.json": {
+      "sha256": "0d4b3a95d93711145a82f4cc3869e16280a3cefbb8978aeb72f66749533d385b",
+      "timing_only": "accepted",
+      "altered_scientific_field": "rejected",
+      "altered_reference": "rejected"
+    },
+    "QWEN06.json": {
+      "sha256": "6f0923b3b1ecd4ac417b400d7714431128dab812b13d6d1903767c43d504c4e8",
+      "timing_only": "accepted",
+      "altered_scientific_field": "rejected",
+      "altered_reference": "rejected"
+    }
+  },
+  "pandas": "3.0.6",
+  "cpu_s": 0.40624852199999995
+}

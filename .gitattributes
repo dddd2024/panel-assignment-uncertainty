@@ -1,0 +1,2 @@
+# Keep data, source and checksum files byte-identical across platforms.
+* -text

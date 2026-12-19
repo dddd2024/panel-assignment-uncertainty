@@ -1,0 +1,22 @@
+{
+  "3": {
+    "checks": 20,
+    "eligible_blocks": 40,
+    "full_support_endpoints": 12,
+    "weighted_human_cross_term": "30329744/1435875"
+  },
+  "5": {
+    "checks": 539,
+    "eligible_blocks": 38,
+    "full_support_endpoints": 12,
+    "common_value": "12988949986744998577133/5238642481699317243000"
+  },
+  "inputs": {
+    "worker-pauc.csv": "37adfb8b5d69c49b966692d052f670b6c91ba31377571ac228a9c86f9354f96e",
+    "reference-pauc.csv": "e3c94630484bc8b700383065fe97fad641a6cf1168c54d8eccfc07d51de872b9",
+    "BALANCED.json": "3467000e11c40778eba559242b42bb1fae8137bd383b975d82ee6b21703bc7c3",
+    "CHECK_TRANSFER.json": "8820d38c8afd8d580d6e99c3c56c153acb510f89a7a416835424f19b6f992e27",
+    "FIVE_EQUALIZER.json": "113a01523f97e6201d3c748041c81701dc461fa43601e24de6afb5bd7c35ad89"
+  },
+  "cpu_s": 2.362975723
+}

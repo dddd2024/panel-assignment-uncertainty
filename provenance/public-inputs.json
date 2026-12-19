@@ -1,0 +1,22 @@
+{
+  "public_snapshot": "4c82057ae8565322eec1d4649175dad440ca4c68",
+  "public_source": "https://github.com/KevinRoitero/crowdsourcingTruthfulness/tree/4c82057ae8565322eec1d4649175dad440ca4c68",
+  "data_paths": {
+    "answers.csv": [
+      "SIGIR2020/DataFrame/workers_answers.csv",
+      "7b959758594d295006310c1ba8c7aa4953b7c31cd910324ff4bee6b8e019ad44"
+    ],
+    "reference.csv": [
+      "SIGIR2020/PolitiFact-Ground_Truth.csv",
+      "309a6924be3e6b8e13c212a74adbc21024a8d3a76cea40a0f10f19e417731940"
+    ],
+    "worker-pauc.csv": [
+      "PAUC2021/DataFrame/workers_answers.csv",
+      "37adfb8b5d69c49b966692d052f670b6c91ba31377571ac228a9c86f9354f96e"
+    ],
+    "reference-pauc.csv": [
+      "PAUC2021/PolitiFact-Ground_Truth.csv",
+      "e3c94630484bc8b700383065fe97fad641a6cf1168c54d8eccfc07d51de872b9"
+    ]
+  }
+}

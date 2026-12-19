@@ -1,0 +1,136 @@
+{
+  "3": {
+    "independent_transfer_checks": 45,
+    "all_fair_gaps_equal_human": true,
+    "all_endpoints": {
+      "status": "exact",
+      "rank": 3,
+      "positive_all": true,
+      "weights": {
+        "4_all": [
+          149,
+          2735
+        ],
+        "4_low": [
+          149,
+          2735
+        ],
+        "4_high": [
+          149,
+          2735
+        ],
+        "1_all": [
+          149,
+          2735
+        ],
+        "1_low": [
+          149,
+          2735
+        ],
+        "1_high": [
+          149,
+          2735
+        ],
+        "2_all": [
+          481,
+          2735
+        ],
+        "2_low": [
+          149,
+          2735
+        ],
+        "2_high": [
+          149,
+          2735
+        ],
+        "3_all": [
+          764,
+          2735
+        ],
+        "3_low": [
+          149,
+          2735
+        ],
+        "3_high": [
+          149,
+          2735
+        ]
+      }
+    },
+    "per_endpoint": {
+      "all": {
+        "status": "exact",
+        "rank": 3,
+        "positive_all": true,
+        "weights": {
+          "4_all": [
+            2235,
+            11147
+          ],
+          "1_all": [
+            2235,
+            11147
+          ],
+          "2_all": [
+            11540,
+            33441
+          ],
+          "3_all": [
+            8491,
+            33441
+          ]
+        }
+      },
+      "low": {
+        "status": "no_fair_mixture_certificate",
+        "rank": 3
+      },
+      "high": {
+        "status": "exact",
+        "rank": 3,
+        "positive_all": true,
+        "weights": {
+          "4_high": [
+            123,
+            593
+          ],
+          "1_high": [
+            123,
+            593
+          ],
+          "2_high": [
+            413,
+            1186
+          ],
+          "3_high": [
+            281,
+            1186
+          ]
+        }
+      }
+    }
+  },
+  "5": {
+    "independent_transfer_checks": 36,
+    "all_fair_gaps_equal_human": false,
+    "all_endpoints": {
+      "status": "no_fair_mixture_certificate",
+      "rank": 9
+    },
+    "per_endpoint": {
+      "all": {
+        "status": "no_exact_extension",
+        "rank": 4
+      },
+      "low": {
+        "status": "no_exact_extension",
+        "rank": 4
+      },
+      "high": {
+        "status": "no_exact_extension",
+        "rank": 4
+      }
+    }
+  },
+  "process_cpu_s": 1.5349313889999998
+}

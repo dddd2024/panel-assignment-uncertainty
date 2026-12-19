@@ -1,0 +1,88 @@
+{
+  "3": {
+    "fair_denominator": 290304000,
+    "endpoints": {
+      "all": {
+        "mixed_uniform_spread": 0.0,
+        "mixed_class_range_numerators": [
+          4854456320,
+          4854456320
+        ],
+        "adjusted_uniform_spread": 0.0,
+        "adjusted_class_range_numerators": [
+          218301440,
+          218301440
+        ],
+        "block_column_class_checks_per_identity": 25600
+      },
+      "low": {
+        "mixed_uniform_spread": 0.0,
+        "mixed_class_range_numerators": [
+          2664345600,
+          2664345600
+        ],
+        "adjusted_uniform_spread": 0.0,
+        "adjusted_class_range_numerators": [
+          -51609600,
+          -51609600
+        ],
+        "block_column_class_checks_per_identity": 25600
+      },
+      "high": {
+        "mixed_uniform_spread": 0.0,
+        "mixed_class_range_numerators": [
+          2190110720,
+          2190110720
+        ],
+        "adjusted_uniform_spread": 0.0,
+        "adjusted_class_range_numerators": [
+          155540480,
+          155540480
+        ],
+        "block_column_class_checks_per_identity": 25600
+      }
+    }
+  },
+  "5": {
+    "fair_denominator": 6096384000,
+    "endpoints": {
+      "all": {
+        "mixed_uniform_spread": 0.012912698412698412,
+        "mixed_class_range_numerators": [
+          87902807040,
+          87981527808
+        ],
+        "adjusted_uniform_spread": 0.05455555555555556,
+        "adjusted_class_range_numerators": [
+          -3028776192,
+          -2696184576
+        ]
+      },
+      "low": {
+        "mixed_uniform_spread": 0.0041005291005291,
+        "mixed_class_range_numerators": [
+          49389765120,
+          49414763520
+        ],
+        "adjusted_uniform_spread": 0.0034973544973544973,
+        "adjusted_class_range_numerators": [
+          -1881501696,
+          -1860180480
+        ]
+      },
+      "high": {
+        "mixed_uniform_spread": 0.004082010582010582,
+        "mixed_class_range_numerators": [
+          37300006656,
+          37324892160
+        ],
+        "adjusted_uniform_spread": 0.011772486772486773,
+        "adjusted_class_range_numerators": [
+          -55989504,
+          15780096
+        ]
+      }
+    }
+  },
+  "cpu_s": 1.831313841
+}

@@ -1,0 +1,98 @@
+{
+  "uniform_approx": [
+    0.019815059445178335,
+    0.10911492734478204
+  ],
+  "uniform": [
+    "15/757",
+    "413/3785"
+  ],
+  "all": {
+    "human_minimizer_classes": [
+      0,
+      1,
+      8
+    ],
+    "nonzero_pair_terms": 189,
+    "nonzero_linear_terms": 93,
+    "support": {
+      "0": [
+        "1/5",
+        "1/5",
+        "75/757"
+      ],
+      "1": [
+        "0",
+        "1/10",
+        "676/757"
+      ],
+      "8": [
+        "0",
+        "0",
+        "6/757"
+      ]
+    },
+    "signed_double_area": "1/50"
+  },
+  "low": {
+    "human_minimizer_classes": [
+      3,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "nonzero_pair_terms": 48,
+    "nonzero_linear_terms": 44,
+    "support": {
+      "7": [
+        "0",
+        "2/15",
+        "789/1514"
+      ],
+      "11": [
+        "1/15",
+        "2/15",
+        "225/757"
+      ],
+      "14": [
+        "0",
+        "0",
+        "275/1514"
+      ]
+    },
+    "signed_double_area": "-2/225"
+  },
+  "high": {
+    "human_minimizer_classes": [
+      3,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "nonzero_pair_terms": 32,
+    "nonzero_linear_terms": 30,
+    "support": {
+      "7": [
+        "0",
+        "2/15",
+        "789/1514"
+      ],
+      "11": [
+        "1/15",
+        "2/15",
+        "225/757"
+      ],
+      "14": [
+        "0",
+        "0",
+        "275/1514"
+      ]
+    },
+    "signed_double_area": "-2/225"
+  },
+  "cpu_s": 0.121500884
+}

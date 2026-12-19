@@ -1,0 +1,46 @@
+{
+  "core_orbits": 23,
+  "inputs": {
+    "BALANCED": "3467000e11c40778eba559242b42bb1fae8137bd383b975d82ee6b21703bc7c3",
+    "MIXTURES": "4295509009d966aa47f1baf36f0f73d6fa51e2cec8c2b1e13b49397beedc7668",
+    "ISOLATE": "e4b6255f1959129d2688f417f3a37deae68d141479f05bd216bf640c8c551636",
+    "MEASURED": "d3746b44dc5e11d60918dd1625dc7d9bd2e5f46d681790bab874bdb9eb525a09",
+    "QWEN17": "0d4b3a95d93711145a82f4cc3869e16280a3cefbb8978aeb72f66749533d385b",
+    "QWEN06": "6f0923b3b1ecd4ac417b400d7714431128dab812b13d6d1903767c43d504c4e8"
+  },
+  "3": {
+    "classes": 20,
+    "raw_templates": 7570,
+    "checked_duals": 6,
+    "checked_model_variances": 360,
+    "spread": {
+      "checked_ordered_pairs": 380,
+      "after_integer_filter": 1,
+      "exact_peak_fraction": [
+        229093938,
+        6213097043
+      ],
+      "peak_percent": 3.687274420703105
+    }
+  },
+  "5": {
+    "classes": 539,
+    "raw_templates": 14080200,
+    "checked_duals": 6,
+    "checked_model_variances": 9702,
+    "spread": {
+      "checked_ordered_pairs": 289982,
+      "after_integer_filter": 1,
+      "exact_peak_fraction": [
+        2493274882,
+        56738706665
+      ],
+      "peak_percent": 4.394310389767853
+    }
+  },
+  "execution": {
+    "numpy": "2.5.5",
+    "elapsed_s": 3.314482416957617,
+    "process_cpu_s": 3.314260088
+  }
+}

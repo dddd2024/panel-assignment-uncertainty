@@ -1,0 +1,61 @@
+{
+  "examples": [
+    {
+      "seats": 5,
+      "named_people": 16,
+      "items": 8,
+      "model_columns": 256,
+      "weighted_placements_per_lottery": 56,
+      "permutations_per_placement": 1440,
+      "same_role_marginals_and_loads": true,
+      "same_mixed_mean": true,
+      "human_total": 4,
+      "delta_human_variance": 0,
+      "delta_mixed_variance": -1,
+      "delta_paired_variance": -1
+    },
+    {
+      "seats": 7,
+      "named_people": 18,
+      "items": 8,
+      "model_columns": 256,
+      "weighted_placements_per_lottery": 56,
+      "permutations_per_placement": 1440,
+      "same_role_marginals_and_loads": true,
+      "same_mixed_mean": true,
+      "human_total": 4,
+      "delta_human_variance": 0,
+      "delta_mixed_variance": -1,
+      "delta_paired_variance": -1
+    },
+    {
+      "seats": 9,
+      "named_people": 20,
+      "items": 8,
+      "model_columns": 256,
+      "weighted_placements_per_lottery": 56,
+      "permutations_per_placement": 1440,
+      "same_role_marginals_and_loads": true,
+      "same_mixed_mean": true,
+      "human_total": 4,
+      "delta_human_variance": 0,
+      "delta_mixed_variance": -1,
+      "delta_paired_variance": -1
+    },
+    {
+      "seats": 11,
+      "named_people": 22,
+      "items": 8,
+      "model_columns": 256,
+      "weighted_placements_per_lottery": 56,
+      "permutations_per_placement": 1440,
+      "same_role_marginals_and_loads": true,
+      "same_mixed_mean": true,
+      "human_total": 4,
+      "delta_human_variance": 0,
+      "delta_mixed_variance": -1,
+      "delta_paired_variance": -1
+    }
+  ],
+  "process_cpu_s": 0.013313485
+}
